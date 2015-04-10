@@ -1,6 +1,7 @@
 Welcome to the MCGeneration wiki!
 
 --test--
+<pre>
 set group_subprocesses Auto
 set ignore_six_quark_processes False
 set loop_optimized_output True
@@ -17,4 +18,5 @@ import model loop_sm
 generate p p > t t~ j j [QCD] @0
 add process p p > t t~ g g [QCD] @1
 output NLO_ttjj
+</pre>
 +++++++++++++++++
