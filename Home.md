@@ -1,6 +1,6 @@
 Welcome to the MCGeneration wiki!
 
---ttjj--
+--ttjj for 5F--
 <pre>
 set group_subprocesses Auto
 set ignore_six_quark_processes False
